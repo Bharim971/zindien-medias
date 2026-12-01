@@ -112,6 +112,706 @@
    "cr": "Filo gèn'",
    "lic": "CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central(%C3%A9pices).jpg"
+  },
+  "lieu:are:0": {
+   "src": "are/are-0-baps-shri-swaminarayan-hindu-mandir-night-view.jpg",
+   "alt": "BAPS Shri Swaminarayan Hindu Mandir Night View",
+   "cr": "Prime Minister's Office",
+   "lic": "GODL-India",
+   "u": "https://commons.wikimedia.org/wiki/File:BAPS_Shri_Swaminarayan_Hindu_Mandir_Night_View.jpg"
+  },
+  "lieu:are:2": {
+   "src": "are/are-2-jebel-ali-hindu-temple-dubai.jpg",
+   "alt": "Jebel Ali Hindu temple, Dubai",
+   "cr": "Rohitshiv",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Jebel_Ali_Hindu_temple,_Dubai.jpg"
+  },
+  "lieu:can:0": {
+   "src": "can/can-0-gerrard-street-toronto.jpg",
+   "alt": "Gerrard Street, Toronto",
+   "cr": "SimonP",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Gerrard_Street,_Toronto.JPG"
+  },
+  "lieu:can:1": {
+   "src": "can/can-1-baps-shri-swaminarayan-mandir-toronto.jpg",
+   "alt": "BAPS Shri Swaminarayan Mandir, Toronto",
+   "cr": "Ian Muttoo",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:BAPS_Shri_Swaminarayan_Mandir,_Toronto.jpg"
+  },
+  "lieu:can:2": {
+   "src": "can/can-2-photograph-of-komagata-maru-park-springdale-brampt.jpg",
+   "alt": "Photograph of Komagata Maru Park, Springdale, Brampton, Ontario, Canada 02",
+   "cr": "MaplesyrupSushi",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Photograph_of_Komagata_Maru_Park,_Springdale,_Brampton,_Ontario,_Canada_02.jpg"
+  },
+  "lieu:fji:0": {
+   "src": "fji/fji-0-nasova-house-in-levuka-fiji.jpg",
+   "alt": "Nasova House in Levuka Fiji",
+   "cr": "Anton Leddin",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nasova_House_in_Levuka_Fiji.jpg"
+  },
+  "lieu:fji:1": {
+   "src": "fji/fji-1-nadi-sri-siva-subramaniya-temple.jpg",
+   "alt": "Nadi Sri Siva Subramaniya Temple",
+   "cr": "Dead.rabbit",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nadi_Sri_Siva_Subramaniya_Temple.jpg"
+  },
+  "lieu:gbr:0": {
+   "src": "gbr/gbr-0-neasden-baps-shri-swaminarayan-hindu-mandir-geogra.jpg",
+   "alt": "Neasden, BAPS Shri Swaminarayan Hindu Mandir - geograph.org.uk - 2083668",
+   "cr": "Nigel Cox",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Neasden,_BAPS_Shri_Swaminarayan_Hindu_Mandir_-_geograph.org.uk_-_2083668.jpg"
+  },
+  "lieu:gbr:1": {
+   "src": "gbr/gbr-1-the-broadway-southall-geograph-org-uk-368242.jpg",
+   "alt": "The Broadway, Southall - geograph.org.uk - 368242",
+   "cr": "Danny Robinson",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:The_Broadway,_Southall_-_geograph.org.uk_-_368242.jpg"
+  },
+  "lieu:gbr:3": {
+   "src": "gbr/gbr-3-belgrave-leicester-069790-cb866afa.jpg",
+   "alt": "Belgrave Leicester 069790 cb866afa",
+   "cr": "Kate Jewell",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Belgrave_Leicester_069790_cb866afa.jpg"
+  },
+  "lieu:ind:1": {
+   "src": "ind/ind-1-beach-promenade-pondicherry-india.jpg",
+   "alt": "Beach Promenade, Pondicherry, India",
+   "cr": "Dey.sandip",
+   "lic": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Beach_Promenade,_Pondicherry,_India.jpg"
+  },
+  "lieu:ind:2": {
+   "src": "ind/ind-2-karaikal-port.jpg",
+   "alt": "Karaikal port",
+   "cr": "Nissar16",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Karaikal_port.jpg"
+  },
+  "lieu:ind:3": {
+   "src": "ind/ind-3-chennai-port-aerial-view.jpg",
+   "alt": "Chennai Port aerial view",
+   "cr": "Saiphani02",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chennai_Port_aerial_view.jpg"
+  },
+  "lieu:ind:5": {
+   "src": "ind/ind-5-meenakshi-temple-madurai-india.jpg",
+   "alt": "Meenakshi Temple, Madurai, India",
+   "cr": "Vyacheslav Argenberg",
+   "lic": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Meenakshi_Temple,_Madurai,_India.jpg"
+  },
+  "lieu:ind:6": {
+   "src": "ind/ind-6-varanasi-2010-ghats3.jpg",
+   "alt": "Varanasi 2010 ghats3",
+   "cr": "Marcin Białek",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Varanasi_2010_ghats3.jpg"
+  },
+  "lieu:mus:0": {
+   "src": "mus/mus-0-aapravasi-ghat-museum-mauritius-41.jpg",
+   "alt": "Aapravasi Ghat Museum, Mauritius (41)",
+   "cr": "Suyash Dwivedi",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Aapravasi_Ghat_Museum,_Mauritius_(41).jpg"
+  },
+  "lieu:mus:1": {
+   "src": "mus/mus-1-ganga-talao-hindu-temple-2.jpg",
+   "alt": "Ganga Talao Hindu Temple 2",
+   "cr": "Martin Falbisoner",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ganga_Talao_Hindu_Temple_2.JPG"
+  },
+  "lieu:mus:2": {
+   "src": "mus/mus-2-triolet-maheswarnath-mandir-door.jpg",
+   "alt": "Triolet,Maheswarnath Mandir, Door",
+   "cr": "Karsten Ratzke",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Triolet,Maheswarnath_Mandir,_Door.JPG"
+  },
+  "lieu:mys:0": {
+   "src": "mys/mys-0-gombak-selangor-batu-caves-01.jpg",
+   "alt": "Gombak Selangor Batu-Caves-01",
+   "cr": "CEphoto, Uwe Aranas",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Gombak_Selangor_Batu-Caves-01.jpg"
+  },
+  "lieu:mys:1": {
+   "src": "mys/mys-1-sri-mahamariamman-temple-kuala-lumpur-altar-for-of.jpg",
+   "alt": "Sri Mahamariamman Temple, Kuala Lumpur. Altar for offerings. 2019-12-07 17-19-01",
+   "cr": "Shesmax",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sri_Mahamariamman_Temple,_Kuala_Lumpur._Altar_for_offerings._2019-12-07_17-19-01.jpg"
+  },
+  "lieu:mys:2": {
+   "src": "mys/mys-2-kuala-lumpur-brickfields-little-india-fountain-201.jpg",
+   "alt": "Kuala Lumpur. Brickfields. Little India Fountain. 2019-12-14 09-25-26",
+   "cr": "Shesmax",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur._Brickfields._Little_India_Fountain._2019-12-14_09-25-26.jpg"
+  },
+  "lieu:mys:3": {
+   "src": "mys/mys-3-street-scene-little-india-george-town-penang-malay.jpg",
+   "alt": "Street Scene - Little India - George Town - Penang - Malaysia (35445172795)",
+   "cr": "Adam Jones from Kelowna, BC, Canada",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Street_Scene_-_Little_India_-_George_Town_-_Penang_-_Malaysia_(35445172795).jpg"
+  },
+  "lieu:reu:0": {
+   "src": "reu/reu-0-quartier-d-isolement-lazaret-n1-grande-chaloupe.jpg",
+   "alt": "Quartier-d'isolement-lazaret-n°1-Grande-Chaloupe",
+   "cr": "Thierry Caro",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Quartier-d%27isolement-lazaret-n%C2%B01-Grande-Chaloupe.JPG"
+  },
+  "lieu:sgp:0": {
+   "src": "sgp/sgp-0-little-india-singapore-lrm-20230818-202704-rr.jpg",
+   "alt": "Little India, Singapore (LRM 20230818 202704-RR)",
+   "cr": "Matti Blume",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapore_(LRM_20230818_202704-RR).jpg"
+  },
+  "lieu:sgp:1": {
+   "src": "sgp/sgp-1-templo-sri-veeramakaliamman-singapur-2023-08-17-dd.jpg",
+   "alt": "Templo Sri Veeramakaliamman, Singapur, 2023-08-17, DD 01",
+   "cr": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Templo_Sri_Veeramakaliamman,_Singapur,_2023-08-17,_DD_01.jpg"
+  },
+  "lieu:sgp:2": {
+   "src": "sgp/sgp-2-sri-mariamman-temple-singapore-3-amk.jpg",
+   "alt": "Sri Mariamman Temple Singapore 3 amk",
+   "cr": "AngMoKio.",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sri_Mariamman_Temple_Singapore_3_amk.jpg"
+  },
+  "lieu:sgp:3": {
+   "src": "sgp/sgp-3-indian-heritage-centre-singapore-20150423-05.jpg",
+   "alt": "Indian Heritage Centre, Singapore - 20150423-05",
+   "cr": "Smuconlaw",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Indian_Heritage_Centre,_Singapore_-_20150423-05.jpg"
+  },
+  "lieu:sgp:4": {
+   "src": "sgp/sgp-4-tekka-centre-wet-market.jpg",
+   "alt": "Tekka Centre Wet Market",
+   "cr": "Kari.Shouur",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tekka_Centre_Wet_Market.jpg"
+  },
+  "lieu:sur:0": {
+   "src": "sur/sur-0-paramaribo-kleine-combeweg-baba-en-mai-20160922.jpg",
+   "alt": "Paramaribo - Kleine Combeweg - Baba en Mai 20160922",
+   "cr": "Krishnapersad Khedoe",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Paramaribo_-_Kleine_Combeweg_-_Baba_en_Mai_20160922.jpg"
+  },
+  "lieu:sur:1": {
+   "src": "sur/sur-1-lalla-rookh-complex-3.jpg",
+   "alt": "Lalla Rookh Complex, 3",
+   "cr": "Ymnes",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lalla_Rookh_Complex,_3.jpg"
+  },
+  "lieu:tto:0": {
+   "src": "tto/tto-0-2-nelson-island-trinidad-postcard-1908.jpg",
+   "alt": "2 Nelson Island Trinidad Postcard 1908",
+   "cr": "Auteur inconnu",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:2_Nelson_Island_Trinidad_Postcard_1908.jpg"
+  },
+  "lieu:tto:2": {
+   "src": "tto/tto-2-indian-caribbean-historical-museum.jpg",
+   "alt": "Indian Caribbean Historical Museum",
+   "cr": "Kalamazadkhan",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Indian_Caribbean_Historical_Museum.jpg"
+  },
+  "lieu:tto:5": {
+   "src": "tto/tto-5-debe-doubles-trinidad-tobago.jpg",
+   "alt": "Debe doubles - Trinidad & Tobago",
+   "cr": "Kalamazadkhan",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Debe_doubles_-_Trinidad_%26_Tobago.jpg"
+  },
+  "lieu:usa:1": {
+   "src": "usa/usa-1-74th-street-east-sidewalk-between-37th-ave-and-37t.jpg",
+   "alt": "74th Street (east sidewalk) between 37th Ave and 37th Rd, Jackson Heights, Queens, New York",
+   "cr": "Deans Charbal",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:74th_Street_(east_sidewalk)_between_37th_Ave_and_37th_Rd,_Jackson_Heights,_Queens,_New_York.jpg"
+  },
+  "lieu:usa:3": {
+   "src": "usa/usa-3-baps-robbinsville-mandir-mandir-interior.jpg",
+   "alt": "BAPS Robbinsville Mandir - mandir interior",
+   "cr": "Work for hire; Copyright held by BAPS Swaminarayan Sanstha (web: www.baps.org, e",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:BAPS_Robbinsville_Mandir_-_mandir_interior.jpg"
+  },
+  "lieu:usa:4": {
+   "src": "usa/usa-4-sri-venkateswara-temple-penn-hills-01.jpg",
+   "alt": "Sri Venkateswara Temple - Penn Hills 01",
+   "cr": "Bohemian Baltimore",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sri_Venkateswara_Temple_-_Penn_Hills_01.jpg"
+  },
+  "lieu:usa:5": {
+   "src": "usa/usa-5-mahatma-gandhi-district-in-houston-texas.jpg",
+   "alt": "Mahatma Gandhi District in Houston Texas",
+   "cr": "Kylelovesyou",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Mahatma_Gandhi_District_in_Houston_Texas.JPG"
+  },
+  "lieu:zaf:3": {
+   "src": "zaf/zaf-3-juma-masjid-mosque-pillars-20140223.jpg",
+   "alt": "Juma Masjid Mosque Pillars-20140223",
+   "cr": "Akidjoh",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Juma_Masjid_Mosque_Pillars-20140223.jpg"
+  },
+  "lieu:zaf:4": {
+   "src": "zaf/zaf-4-victoria-market-durban.jpg",
+   "alt": "Victoria Market, Durban",
+   "cr": "Scotted400",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Victoria_Market,_Durban.jpg"
+  },
+  "plat:achards": {
+   "src": "plats/achards.jpg",
+   "alt": "Achards de légumes",
+   "cr": "crd!",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Achards_de_l%C3%A9gumes.jpg"
+  },
+  "plat:samoussa": {
+   "src": "plats/samoussa.jpg",
+   "alt": "Les samoussas 03",
+   "cr": "Juliennekeren",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Les_samoussas_03.jpg"
+  },
+  "plat:gulab-jamun": {
+   "src": "plats/gulab-jamun.jpg",
+   "alt": "Two Gulab Jamun in a plate 01",
+   "cr": "Suyash.dwivedi",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg"
+  },
+  "plat:roti": {
+   "src": "plats/roti.jpg",
+   "alt": "Dhalpuri roti, curry chicken, aloo and channa from Hi-Way Roti Shop Nelson Rd, Freeport Trinidad",
+   "cr": "AFRICAN TIGRESS",
+   "lic": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Dhalpuri_roti,_curry_chicken,_aloo_and_channa_from_Hi-Way_Roti_Shop_Nelson_Rd,_Freeport_Trinidad.jpg"
+  },
+  "plat:curry-goat": {
+   "src": "plats/curry-goat.jpg",
+   "alt": "Jamaican curry goat & roti",
+   "cr": "Xaymacan",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Jamaican_curry_goat_%26_roti.jpg"
+  },
+  "plat:pholourie": {
+   "src": "plats/pholourie.jpg",
+   "alt": "MISC Pholourie with Curry Dip",
+   "cr": "Grueslayer",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:MISC_Pholourie_with_Curry_Dip.jpg"
+  },
+  "plat:choka": {
+   "src": "plats/choka.jpg",
+   "alt": "Litti, dal, baigan choka and saag",
+   "cr": "FoodPlate",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Litti,_dal,_baigan_choka_and_saag.jpg"
+  },
+  "plat:channa-aloo": {
+   "src": "plats/channa-aloo.jpg",
+   "alt": "Dhalpuri roti, curry chicken, aloo and channa from Hi-Way Roti Shop Nelson Rd, Freeport Trinidad",
+   "cr": "AFRICAN TIGRESS",
+   "lic": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Dhalpuri_roti,_curry_chicken,_aloo_and_channa_from_Hi-Way_Roti_Shop_Nelson_Rd,_Freeport_Trinidad.jpg"
+  },
+  "plat:barfi": {
+   "src": "plats/barfi.jpg",
+   "alt": "Barfi",
+   "cr": "Miansari66",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Barfi.JPG"
+  },
+  "plat:kheer": {
+   "src": "plats/kheer.jpg",
+   "alt": "Kheer",
+   "cr": "stu spivack",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kheer.jpg"
+  },
+  "plat:bunny-chow": {
+   "src": "plats/bunny-chow.jpg",
+   "alt": "Lamb Bunny Chow with sambals ( a South African Durban dish) (48146796502)",
+   "cr": "CharmaineZoe's Marvelous Melange from England",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lamb_Bunny_Chow_with_sambals_(_a_South_African_Durban_dish)_(48146796502).jpg"
+  },
+  "plat:durban-curry": {
+   "src": "plats/durban-curry.jpg",
+   "alt": "Lamb Durban Curry Rice and Veg 2 Durban Curry Chow Rolls - African Chow",
+   "cr": "Andy Li",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lamb_Durban_Curry_Rice_and_Veg_2_Durban_Curry_Chow_Rolls_-_African_Chow.jpg"
+  },
+  "plat:roti-canai": {
+   "src": "plats/roti-canai.jpg",
+   "alt": "Making Roti Canai",
+   "cr": "AssFeder",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Making_Roti_Canai.jpg"
+  },
+  "plat:nasi-kandar": {
+   "src": "plats/nasi-kandar.jpg",
+   "alt": "Nasi kandar at foodcourt FP UPM",
+   "cr": "Wee Hong",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nasi_kandar_at_foodcourt_FP_UPM.jpg"
+  },
+  "plat:fish-head-curry": {
+   "src": "plats/fish-head-curry.jpg",
+   "alt": "Fish head curry in Singapore - 20130315",
+   "cr": "Jacklee",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fish_head_curry_in_Singapore_-_20130315.jpg"
+  },
+  "plat:murtabak": {
+   "src": "plats/murtabak.jpg",
+   "alt": "Murtabak",
+   "cr": "Mojackjutaily",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Murtabak.jpg"
+  },
+  "plat:thosai": {
+   "src": "plats/thosai.jpg",
+   "alt": "Dosa-chutney-sambhar",
+   "cr": "Roland",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Dosa-chutney-sambhar.jpg"
+  },
+  "plat:murukku": {
+   "src": "plats/murukku.jpg",
+   "alt": "A Traditional Tamil Snack Murukku",
+   "cr": "Thamizhpparithi Maari",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:A_Traditional_Tamil_Snack_Murukku.jpg"
+  },
+  "plat:putu-mayam": {
+   "src": "plats/putu-mayam.jpg",
+   "alt": "Putu mayam",
+   "cr": "boo lee",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Putu_mayam.jpg"
+  },
+  "plat:pongal": {
+   "src": "plats/pongal.jpg",
+   "alt": "Ven Pongal & sakkarai pongal with vada & bonda",
+   "cr": "Raamsanjay",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg"
+  },
+  "plat:tikka-masala": {
+   "src": "plats/tikka-masala.jpg",
+   "alt": "Chicken Tikka Masala KellySue",
+   "cr": "Kelly Sue",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chicken_Tikka_Masala_KellySue.JPG"
+  },
+  "plat:jalebi": {
+   "src": "plats/jalebi.jpg",
+   "alt": "Jalebi 6",
+   "cr": "Gannu03",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Jalebi_6.jpg"
+  },
+  "plat:biryani": {
+   "src": "plats/biryani.jpg",
+   "alt": "A home made plate of mutton biryani served with chicken kassa cooked in the bengali style",
+   "cr": "Subhrajyoti07",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg"
+  },
+  "plat:parotta": {
+   "src": "plats/parotta.jpg",
+   "alt": "Parotta from Kerala",
+   "cr": "Ganesh Mohan T",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Parotta_from_Kerala.jpg"
+  },
+  "plat:karak": {
+   "src": "plats/karak.jpg",
+   "alt": "Mornings in karak chai tend to fade early - IMG 20190123 200913",
+   "cr": "Aasman98",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Mornings_in_karak_chai_tend_to_fade_early_-_IMG_20190123_200913.jpg"
+  },
+  "plat:masala-chai": {
+   "src": "plats/masala-chai.jpg",
+   "alt": "Masala Chai",
+   "cr": "Ganesh Mohan T",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg"
+  },
+  "plat:lassi": {
+   "src": "plats/lassi.jpg",
+   "alt": "Mango Lassi and Butter Milk - Vel South Indian Kitchen + Bar",
+   "cr": "Andy Li",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Mango_Lassi_and_Butter_Milk_-_Vel_South_Indian_Kitchen_%2B_Bar.jpg"
+  },
+  "plat:kulambu": {
+   "src": "plats/kulambu.jpg",
+   "alt": "Grandmas Delight-Idli with Chicken Kulambu(Gravy)",
+   "cr": "Kavin.B",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Grandmas_Delight-Idli_with_Chicken_Kulambu(Gravy).jpg"
+  },
+  "plat:idli": {
+   "src": "plats/idli.jpg",
+   "alt": "Idli Sambar",
+   "cr": "Soumya dey at English Wikipedia",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG"
+  },
+  "plat:litti-chokha": {
+   "src": "plats/litti-chokha.jpg",
+   "alt": "Litti Chokha 2",
+   "cr": "Eddie Stann",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Litti_Chokha_2.jpg"
+  },
+  "plat:laddu": {
+   "src": "plats/laddu.jpg",
+   "alt": "Besan Laddu cropped",
+   "cr": "Tinkesh ; cropped by Off-shell",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Besan_Laddu_cropped.jpg"
+  },
+  "lieu:ind:0": {
+   "src": "ind/ind-0-indenture-memorial-kidderepore.jpg",
+   "alt": "Indenture Memorial, Kidderepore",
+   "cr": "Rangan Datta Wiki",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Indenture_Memorial,_Kidderepore.jpg"
+  },
+  "lieu:reu:2": {
+   "src": "reu/reu-2-temple-du-colosse.jpg",
+   "alt": "Temple-du-Colosse",
+   "cr": "Thierry Caro",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Temple-du-Colosse.JPG"
+  },
+  "lieu:reu:3": {
+   "src": "reu/reu-3-temple-tamoul-a-saint-andre-1.jpg",
+   "alt": "Temple tamoul à Saint André (1)",
+   "cr": "qdos",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Temple_tamoul_%C3%A0_Saint_Andr%C3%A9_(1).jpg"
+  },
+  "lieu:tto:1": {
+   "src": "tto/tto-1-tnt-temple-in-the-sea-3.jpg",
+   "alt": "TnT Temple in the Sea 3",
+   "cr": "Grueslayer",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:TnT_Temple_in_the_Sea_3.jpg"
+  },
+  "plat:doubles": {
+   "src": "plats/doubles.jpg",
+   "alt": "Wrapped doubles on a plate",
+   "cr": "999real",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Wrapped_doubles_on_a_plate.jpg"
+  },
+  "plat:saheena": {
+   "src": "plats/saheena.jpg",
+   "alt": "FOOD Saheena 1",
+   "cr": "Grueslayer",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:FOOD_Saheena_1.jpg"
+  },
+  "chap:usa:religion": {
+   "src": "chap/usa-religion.jpg",
+   "alt": "Arizona Vedic Cultural Center Of Swaminarayan Gurukul USA",
+   "cr": "Ananda262",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Arizona_Vedic_Cultural_Center_Of_Swaminarayan_Gurukul_USA.jpg"
+  },
+  "chap:are:religion": {
+   "src": "chap/are-religion.jpg",
+   "alt": "Hindu Temple Dubai",
+   "cr": "Sathiyaraj",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_Temple_Dubai.jpg"
+  },
+  "chap:mys:religion": {
+   "src": "chap/mys-religion.jpg",
+   "alt": "2 Inside a Hindu Temple in Malaysia",
+   "cr": "Craig Morey from North London, UK",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:2_Inside_a_Hindu_Temple_in_Malaysia.jpg"
+  },
+  "chap:mmr:religion": {
+   "src": "chap/mmr-religion.jpg",
+   "alt": "Hindu shrine inside a Buddhist temple complex in Myanmar",
+   "cr": "Esme Vos",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_shrine_inside_a_Buddhist_temple_complex_in_Myanmar.jpg"
+  },
+  "chap:zaf:religion": {
+   "src": "chap/zaf-religion.jpg",
+   "alt": "9 2 407 0004-First Indian Temple in SA-KZN-s",
+   "cr": "Janek Szymanowski",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:9_2_407_0004-First_Indian_Temple_in_SA-KZN-s.jpg"
+  },
+  "chap:lka:religion": {
+   "src": "chap/lka-religion.jpg",
+   "alt": "1ம் திருவிழா",
+   "cr": "Selvarajah Gowshika",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:1%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF%E0%AE%B4%E0%AE%BE.jpg"
+  },
+  "chap:aus:religion": {
+   "src": "chap/aus-religion.jpg",
+   "alt": "Melbourne pillaiyar koyil",
+   "cr": "கோபி",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Melbourne_pillaiyar_koyil.jpg"
+  },
+  "chap:tto:religion": {
+   "src": "chap/tto-religion.jpg",
+   "alt": "Hanoman - panoramio",
+   "cr": "James Roberts (Jampp…",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hanoman_-_panoramio.jpg"
+  },
+  "chap:npl:religion": {
+   "src": "chap/npl-religion.jpg",
+   "alt": "A small cultural structure in Sanga",
+   "cr": "Anusha Bhetwal",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:A_small_cultural_structure_in_Sanga.jpg"
+  },
+  "chap:omn:religion": {
+   "src": "chap/omn-religion.jpg",
+   "alt": "Ayyapa Puja Muscat",
+   "cr": "కాసుబాబు",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ayyapa_Puja_Muscat.JPG"
+  },
+  "chap:sgp:religion": {
+   "src": "chap/sgp-religion.jpg",
+   "alt": "Hindu Temple,Singapore",
+   "cr": "Aara911",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_Temple,Singapore.JPG"
+  },
+  "chap:deu:religion": {
+   "src": "chap/deu-religion.jpg",
+   "alt": "WUS02893",
+   "cr": "Rainer Halama",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:WUS02893.jpg"
+  },
+  "chap:ita:religion": {
+   "src": "chap/ita-religion.jpg",
+   "alt": "Prabhupada desh",
+   "cr": "Dedda71",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Prabhupada_desh.jpg"
+  },
+  "chap:prt:religion": {
+   "src": "chap/prt-religion.jpg",
+   "alt": "Jagannath chariot procession Hindu car festival, Lisbon Portugal",
+   "cr": "Pedro Ribeiro Simões from Lisboa, Portugal",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Jagannath_chariot_procession_Hindu_car_festival,_Lisbon_Portugal.jpg"
+  },
+  "chap:fra:religion": {
+   "src": "chap/fra-religion.jpg",
+   "alt": "Temple de Muthumariamman - 26 rue du Département - Paris",
+   "cr": "Benoît Prieur",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Temple_de_Muthumariamman_-_26_rue_du_D%C3%A9partement_-_Paris.jpg"
+  },
+  "chap:swe:religion": {
+   "src": "chap/swe-religion.jpg",
+   "alt": "Hindu Mandir Helenelund",
+   "cr": "Ulf Rydin",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_Mandir_Helenelund.jpg"
+  },
+  "chap:ken:religion": {
+   "src": "chap/ken-religion.jpg",
+   "alt": "Hindu temple in Nairobi Kenya",
+   "cr": "Jeff  Hamaoui from San Francisco",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_temple_in_Nairobi_Kenya.jpg"
+  },
+  "chap:tza:religion": {
+   "src": "chap/tza-religion.jpg",
+   "alt": "BAPS Swaminarayan Temple Dar es salaam",
+   "cr": "Vijay8808",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:BAPS_Swaminarayan_Temple_Dar_es_salaam.jpg"
+  },
+  "chap:uga:religion": {
+   "src": "chap/uga-religion.jpg",
+   "alt": "Hindu temple uganda",
+   "cr": "Vincentmindless",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_temple_uganda.jpg"
+  },
+  "chap:nor:religion": {
+   "src": "chap/nor-religion.jpg",
+   "alt": "Bergen Hindu Sabha Temple",
+   "cr": "Shaileshnarawane",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bergen_Hindu_Sabha_Temple.JPG"
+  },
+  "chap:moz:religion": {
+   "src": "chap/moz-religion.jpg",
+   "alt": "Hindu temple altar in Mozambique",
+   "cr": "Leandro Neumann Ciuffo",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hindu_temple_altar_in_Mozambique.jpg"
+  },
+  "chap:bwa:religion": {
+   "src": "chap/bwa-religion.jpg",
+   "alt": "ISKCON gaborone Botswana",
+   "cr": "Aswinpai",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:ISKCON_gaborone_Botswana.jpg"
+  },
+  "chap:cze:religion": {
+   "src": "chap/cze-religion.jpg",
+   "alt": "Hare Krishna musicians",
+   "cr": "old_s",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Hare_Krishna_musicians.jpg"
+  },
+  "chap:hun:religion": {
+   "src": "chap/hun-religion.jpg",
+   "alt": "Nandafalvi Hindu templom",
+   "cr": "Rolcsito",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Nandafalvi_Hindu_templom.JPG"
   }
  }
 }

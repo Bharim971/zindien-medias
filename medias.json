@@ -1,0 +1,117 @@
+{
+ "updated": "2026-12-01",
+ "items": {
+  "lieu:glp:0": {
+   "src": "glp/darse-pointe-a-pitre.jpg",
+   "alt": "La Darse de Pointe-à-Pitre",
+   "cr": "Filo gèn'",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Darse_Pointe-%C3%A0-Pitre_Guadeloupe.jpg"
+  },
+  "lieu:glp:3": {
+   "src": "glp/memorial-acte.jpg",
+   "alt": "Le Mémorial ACTe à Pointe-à-Pitre",
+   "cr": "Filo gèn'",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Pointe-%C3%A0-pitre_ACTe_Memorial.jpg"
+  },
+  "lieu:glp:4": {
+   "src": "glp/temple-changy.jpg",
+   "alt": "Le temple hindou de Changy, Capesterre-Belle-Eau",
+   "cr": "Enrevseluj",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Temple_hindou_de_Changy.jpg"
+  },
+  "plat:colombo": {
+   "src": "plats/colombo.jpg",
+   "alt": "Un colombo en Guadeloupe",
+   "cr": "Chblte118",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colombo_Guadeloupe.jpg"
+  },
+  "plat:colombo-poisson": {
+   "src": "plats/colombo-poisson.jpg",
+   "alt": "Colombo de poisson",
+   "cr": "Arnaud 25",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colombo_de_poisson.jpg"
+  },
+  "plat:massale": {
+   "src": "plats/massale.jpg",
+   "alt": "Massalé d'espadon à La Réunion",
+   "cr": "Benoît Prieur",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Massal%C3%A9_espadon_au_Bourbon_Saveur_974_(Belley),_2.jpg"
+  },
+  "plat:poudre-colombo": {
+   "src": "plats/epices-marche-central.jpg",
+   "alt": "Épices au marché central de Pointe-à-Pitre",
+   "cr": "Filo gèn'",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Epices_du_March%C3%A9_Central.jpg"
+  },
+  "recit:madurai-veeran": {
+   "src": "recits/madurai-veeran.jpg",
+   "alt": "Sculpture de Madurai Veeran (XVIe siècle)",
+   "cr": "Francisharryroy",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Madurai_Veeran_-_16th_Century.jpg"
+  },
+  "recit:draupadi": {
+   "src": "recits/theemithi-puducherry.jpg",
+   "alt": "Marche sur le feu (Thimithi) à Pondichéry, 2024",
+   "cr": "Minolaf",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Thimithi_festival_in_Puducherry,_India,_2024.jpg"
+  },
+  "recit:mariamman": {
+   "src": "recits/sri-mariamman-singapour.jpg",
+   "alt": "Temple Sri Mariamman à Singapour",
+   "cr": "AngMoKio.",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sri_Mariamman_Temple_Singapore_3_amk.jpg"
+  },
+  "recit:ramayana": {
+   "src": "recits/ramlila.jpg",
+   "alt": "Représentation de la Ramlila en Inde",
+   "cr": "Slyronit",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ramlila_performance_at_DLF_Cyber_Hub,_Gurgaon.jpg"
+  },
+  "recit:murugan": {
+   "src": "recits/kavadi-singapour.jpg",
+   "alt": "Kavadi pour Thaipusam à Singapour",
+   "cr": "Germandemat",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kavadi_-_Singapore_Thaipusam_2016.jpg"
+  },
+  "recit:harishchandra": {
+   "src": "recits/harishchandra-ravi-varma.jpg",
+   "alt": "Harishchandra, peinture de Raja Ravi Varma",
+   "cr": "Raja Ravi Varma",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Harishchandra_by_RRV.jpg"
+  },
+  "chap:glp:histoire": {
+   "src": "chap/engages-arrivee.jpg",
+   "alt": "Engagés indiens à leur arrivée aux Antilles (Trinidad, XIXe siècle)",
+   "cr": "Unknown authorUnknown author",
+   "lic": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Newly_arrived_coolies_in_Trinidad.jpg"
+  },
+  "chap:glp:religion": {
+   "src": "chap/temple-changy-2.jpg",
+   "alt": "Temple hindou de Changy, Guadeloupe",
+   "cr": "Enrevseluj",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Temple_hindou_de_Changy_2.jpg"
+  },
+  "chap:glp:cuisine": {
+   "src": "chap/marche-central-epices.jpg",
+   "alt": "Épices au marché central de Pointe-à-Pitre",
+   "cr": "Filo gèn'",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_central(%C3%A9pices).jpg"
+  }
+ }
+}

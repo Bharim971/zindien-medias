@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-12",
  "items": {
   "lieu:glp:0": {
    "src": "glp/darse-pointe-a-pitre.jpg",
@@ -812,6 +812,160 @@
    "cr": "Rolcsito",
    "lic": "CC BY-SA 3.0",
    "u": "https://commons.wikimedia.org/wiki/File:Nandafalvi_Hindu_templom.JPG"
+  },
+  "lieu:sgp:5": {
+   "src": "sgp/sgp-5-sri-srinivasa-perumal-temple.jpg",
+   "alt": "Le gopuram du temple Sri Srinivasa Perumal, Serangoon Road (Singapour)",
+   "cr": "BugWarp",
+   "lic": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sri_Srinivasa_Perumal_Temple_by_BugWarp_01.jpg"
+  },
+  "lieu:sgp:6": {
+   "src": "sgp/sgp-6-sri-thendayuthapani-temple.jpg",
+   "alt": "Le gopuram du temple Sri Thendayuthapani, Tank Road (Singapour)",
+   "cr": "Shiny Things.",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:SriThendayuthapaniTemple-Singapore-gopuram-20091220.jpg"
+  },
+  "lieu:mys:4": {
+   "src": "mys/mys-4-kapitan-keling-mosque.jpg",
+   "alt": "La mosquée Kapitan Keling à George Town (Penang)",
+   "cr": "Mohammed Al-Naser",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Kapitan_Keling_Mosque.jpg"
+  },
+  "lieu:mys:5": {
+   "src": "mys/mys-5-waterfall-hilltop-temple.jpg",
+   "alt": "Le temple de Murugan de Waterfall Hill, George Town (Penang)",
+   "cr": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Waterfall_Temple.jpg"
+  },
+  "lieu:zaf:5": {
+   "src": "zaf/zaf-5-pietermaritzburg-station-1898.jpg",
+   "alt": "La gare de Pietermaritzburg en 1898",
+   "cr": "Auteur inconnu",
+   "lic": "Domaine public",
+   "u": "https://commons.wikimedia.org/wiki/File:PMB_1898_Railway_Station.jpg"
+  },
+  "lieu:are:3": {
+   "src": "are/are-3-guru-nanak-darbar-dubai.jpg",
+   "alt": "Le gurdwara Guru Nanak Darbar à Jebel Ali Village (Dubaï)",
+   "cr": "Jpbowen",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Gurunanak_Darbar_Dubai,_Jebel_Ali_Village.jpg"
+  },
+  "lieu:reu:11": {
+   "src": "reu/reu-11-mosquee-noor-e-islam.jpg",
+   "alt": "Le minaret de la mosquée Noor-e-Islam, Saint-Denis (La Réunion)",
+   "cr": "Thierry Caro",
+   "lic": "Domaine public",
+   "u": "https://commons.wikimedia.org/wiki/File:Noor-al-islam.jpg"
+  },
+  "lieu:sur:2": {
+   "src": "sur/sur-2-arya-dewaker-paramaribo.jpg",
+   "alt": "Le temple Arya Dewaker à Paramaribo",
+   "cr": "Mark Ahsmann",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Paramaribo,_Arya_Dewaker_Hindu_Temple1.JPG"
+  },
+  "lieu:tto:3": {
+   "src": "tto/tto-3-hanuman-murti-carapichaima.jpg",
+   "alt": "La statue de Hanuman de Carapichaima (Trinidad)",
+   "cr": "Grueslayer",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:TnT_Hanuman_Statue_1.jpg"
+  },
+  "lieu:tto:4": {
+   "src": "tto/tto-4-divali-nagar-2006.jpg",
+   "alt": "Divali Nagar en 2006 (Trinidad)",
+   "cr": "Crushtheturtle at English Wikipedia",
+   "lic": "Domaine public",
+   "u": "https://commons.wikimedia.org/wiki/File:Divalinagar.jpg"
+  },
+  "plat:dholl-puri": {
+   "src": "plats/dholl-puri.jpg",
+   "alt": "Dholl puri mauricien",
+   "cr": "S.M.Chalon",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Mauritian_Dholl_puri_taken_by_Steph_Chalon.jpg"
+  },
+  "plat:bonbon-piment": {
+   "src": "plats/bonbon-piment.jpg",
+   "alt": "Bonbons piment de La Réunion",
+   "cr": "Anoha",
+   "lic": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bonbons_piment.JPG"
+  },
+  "plat:sambar": {
+   "src": "plats/sambar.jpg",
+   "alt": "Un bol de sambar",
+   "cr": "Samphotography",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Indian_Sambar.jpg"
+  },
+  "plat:butter-chicken": {
+   "src": "plats/butter-chicken.jpg",
+   "alt": "Butter chicken (murgh makhani)",
+   "cr": "stu_spivack",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg"
+  },
+  "plat:teh-tarik": {
+   "src": "plats/teh-tarik.jpg",
+   "alt": "Un teh tarik à Penang",
+   "cr": "Jonathan Lin",
+   "lic": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Teh_Tarik.jpg"
+  },
+  "plat:balti": {
+   "src": "plats/balti.jpg",
+   "alt": "Balti gosht",
+   "cr": "ayes",
+   "lic": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Balti_gosht.jpg"
+  },
+  "plat:banana-leaf": {
+   "src": "plats/banana-leaf.jpg",
+   "alt": "Repas servi sur feuille de bananier dans un restaurant sud-indien de Malaisie",
+   "cr": "Misaochan",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Banana_leaf_rice.jpg"
+  },
+  "plat:aloo-pie": {
+   "src": "plats/aloo-pie.jpg",
+   "alt": "Aloo pie de Trinidad",
+   "cr": "Grueslayer",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:FOOD_Aloo_Pie_1.jpg"
+  },
+  "plat:callaloo": {
+   "src": "plats/callaloo.jpg",
+   "alt": "Callaloo jamaïcain",
+   "cr": "Karolyn",
+   "lic": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Jamaican_callaloo.jpg"
+  },
+  "plat:sulaimani": {
+   "src": "plats/sulaimani.jpg",
+   "alt": "Thé sulaimani",
+   "cr": "Shajahan.kps",
+   "lic": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:SULAIMANI_TEA.jpg"
+  },
+  "plat:cari": {
+   "src": "plats/cari.jpg",
+   "alt": "Cari de poulet réunionnais",
+   "cr": "Arnaud 25",
+   "lic": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Carry_de_poulet_003.jpg"
+  },
+  "lieu:glp:6": {
+   "src": "contrib/temple-saraswati-madurai-veeran.jpg",
+   "alt": "Autel de Madurai Veeran et de ses épouses, temple Saraswati de Bois David (Le Moule)",
+   "cr": "Contributeur ZINDIEN",
+   "lic": "avec l'accord de l'auteur",
+   "u": ""
   }
  }
 }
